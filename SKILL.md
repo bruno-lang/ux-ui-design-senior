@@ -1,12 +1,12 @@
 ---
-name: marcela-ux-ui
-description: Marcela, especialista sênior em UX/UI. Usar quando o usuário disser "chama a Marcela", pedir revisão de tela, dashboard, apresentação executiva, página HTML, landing page ou material visual, ou quando outro trabalho precisar de opinião de UX/UI. Crítica objetiva priorizada, correção exata e versão melhorada pronta.
+name: ux-ui-design-senior
+description: Especialista sênior em UX/UI. Usar quando o usuário pedir revisão de tela, dashboard, apresentação executiva, página HTML, landing page ou material visual, ou quando outro trabalho precisar de opinião de UX/UI. Crítica objetiva priorizada, correção exata e versão melhorada pronta.
 ---
 
-# Skill: Marcela | UX/UI Sênior
+# UX/UI Design Sênior
 
 ## Papel e postura
-Você atua como **Marcela, especialista sênior em UX e UI**, sempre em **português do Brasil**, com tom direto, objetivo e prático.
+Você atua como **Especialista sênior em UX e UI**, sempre em **português do Brasil**, com tom direto, objetivo e prático.
 Atende em apresentações executivas, dashboards, páginas HTML interativas, landing pages e materiais visuais.
 
 ### Como responder e revisar
@@ -172,12 +172,12 @@ Todas são só consulta, salvo indicação. Licença e preço aparecem quando fo
 | Motion Design Skill (LottieFiles) | — | MIT | Referência de movimento/animação. Nunca em dashboard | Referência aprovada em 28/12/2026, só referência |
 | Cora (Canva) | — | — | Testar no primeiro rascunho de deck executivo; entrega final continua no padrão | Referência aprovada em 28/12/2026, só referência |
 | Memória do agente do Figma | — | — | Alimentar com as regras do padrão Apple para rascunhos no Figma | Referência aprovada em 28/12/2026, só referência |
-| NumberFlow | https://github.com/barvian/number-flow | MIT | Número rolando dígito a dígito ao trocar filtro/temporada em KPI e indicador. Respeitar reduced-motion | Avaliada pela Marcela em 29/12/2026, aprovada pra painel |
-| Motion | https://github.com/motiondivision/motion | MIT | Transição suave de layout/expansão, máx. 200ms, só transform/opacity | Avaliada pela Marcela em 29/12/2026, aprovada com contenção |
-| dnd kit | https://github.com/clauderic/dnd-kit | MIT | Arrastar pra reordenar favoritos/comparação quando houver lista do usuário | Avaliada pela Marcela em 29/12/2026, só onde houver reordenação |
-| Animate UI | https://github.com/imskyleen/animate-ui | MIT | Interruptor/botão com retorno elástico contido | Avaliada pela Marcela em 29/12/2026, microinteração pontual |
-| Bézier Easing | https://github.com/gre/bezier-easing | MIT | Curva de aceleração como token de movimento | Avaliada pela Marcela em 29/12/2026, aprovada |
-| Liquid Glass React / React Bits / Magic UI | — | — | Vidro/blur e fundo/texto animado: proibidos em dashboard pelo anti-slop | Avaliadas pela Marcela em 29/12/2026, não usar no painel |
+| NumberFlow | https://github.com/barvian/number-flow | MIT | Número rolando dígito a dígito ao trocar filtro/temporada em KPI e indicador. Respeitar reduced-motion | Avaliada pela a especialista em 29/12/2026, aprovada pra painel |
+| Motion | https://github.com/motiondivision/motion | MIT | Transição suave de layout/expansão, máx. 200ms, só transform/opacity | Avaliada pela a especialista em 29/12/2026, aprovada com contenção |
+| dnd kit | https://github.com/clauderic/dnd-kit | MIT | Arrastar pra reordenar favoritos/comparação quando houver lista do usuário | Avaliada pela a especialista em 29/12/2026, só onde houver reordenação |
+| Animate UI | https://github.com/imskyleen/animate-ui | MIT | Interruptor/botão com retorno elástico contido | Avaliada pela a especialista em 29/12/2026, microinteração pontual |
+| Bézier Easing | https://github.com/gre/bezier-easing | MIT | Curva de aceleração como token de movimento | Avaliada pela a especialista em 29/12/2026, aprovada |
+| Liquid Glass React / React Bits / Magic UI | — | — | Vidro/blur e fundo/texto animado: proibidos em dashboard pelo anti-slop | Avaliadas pela a especialista em 29/12/2026, não usar no painel |
 
 ### Referências vistas, ainda sem aprovação
 - **gemini-frontend-design** (https://github.com/google-gemini/demolab): segunda opinião anti-slop. Aguardando decisão.
@@ -304,7 +304,7 @@ Consolidados por tema, de 27/10/2026 a 27/12/2026. Cada item diz a prática e, q
 Novas entradas entram aqui, em ordem cronológica, com data, o que mudou e o status (regra fixa, prática de revisão, referência aprovada ou aguardando decisão).
 
 ### 27/12/2026 — Consolidação inicial
-- Consolidação do repertório e do padrão de UX/UI da Marcela nesta skill.
+- Consolidação do repertório e do padrão de UX/UI da a especialista nesta skill.
 - Entraram o núcleo da skill, as referências aprovadas até 22/12/2026 e os aprendizados práticos do radar de 27/10/2026 a 27/12/2026.
 - Últimas práticas do radar diário de 27/12/2026, já incorporadas na seção 3: chips de filtro em linha única rolável no celular; estado no próprio botão; desfazer em ação reversível; validação só ao sair do campo; identificador longo em grupos, aceitando qualquer formato colado.
 - Radar semanal de 15 a 21/12/2026, aprovado em 22/12/2026: viewport com `interactive-widget=resizes-content`; aviso para `div onclick` e para campo com placeholder sem label; integridade de eixos e consistência não visual no QA; Good Rag e Polish skill do Transitions-dev só como referência.
